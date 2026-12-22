@@ -534,9 +534,11 @@ UI/Web/.vscode/settings.json
 /Kavita.Services.Tests/Test Data/ArchiveService/CoverImages/output/*
 UI/Web/.angular/
 BenchmarkDotNet.Artifacts
-.claude/
+# 本 fork 跟踪 Claude 投影；上游曾忽略 .claude/ 与 CLAUDE.md
+!.claude/
+!.claude/**
 Kavita.Server/config/*backup.zip
-CLAUDE.md
+
 
 
 Kavita.Services.Tests/Test Data/ImageService/**/*_output*.*
